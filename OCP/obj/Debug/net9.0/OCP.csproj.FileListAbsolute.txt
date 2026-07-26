@@ -1,0 +1,15 @@
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\bin\Debug\net9.0\OCP.exe
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\bin\Debug\net9.0\OCP.deps.json
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\bin\Debug\net9.0\OCP.runtimeconfig.json
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\bin\Debug\net9.0\OCP.dll
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\bin\Debug\net9.0\OCP.pdb
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\OCP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\OCP.AssemblyInfoInputs.cache
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\OCP.AssemblyInfo.cs
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\OCP.csproj.CoreCompileInputs.cache
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\OCP.sourcelink.json
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\OCP.dll
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\refint\OCP.dll
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\OCP.pdb
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\OCP.genruntimeconfig.cache
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\OCP\obj\Debug\net9.0\ref\OCP.dll

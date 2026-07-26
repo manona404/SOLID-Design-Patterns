@@ -12,3 +12,4 @@ C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID
 C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\SRP\obj\Debug\net9.0\SRP.pdb
 C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\SRP\obj\Debug\net9.0\SRP.genruntimeconfig.cache
 C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\SRP\obj\Debug\net9.0\ref\SRP.dll
+C:\Users\Computrade\source\repos\offline\Solid_Principle\Design_Principles_SOLID\SRP\obj\Debug\net9.0\SRP.sourcelink.json

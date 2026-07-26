@@ -3,8 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{27B3CB53-68CB-48F4-A35D-D7002E57AD7A}|SRP\\SRP.csproj|c:\\users\\computrade\\source\\repos\\offline\\solid_principle\\design_principles_solid\\srp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{27B3CB53-68CB-48F4-A35D-D7002E57AD7A}|SRP\\SRP.csproj|solutionrelative:srp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|c:\\users\\computrade\\source\\repos\\offline\\solid_principle\\design_principles_solid\\ocp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|solutionrelative:ocp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|c:\\users\\computrade\\source\\repos\\offline\\solid_principle\\design_principles_solid\\ocp\\after\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|solutionrelative:ocp\\after\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|c:\\users\\computrade\\source\\repos\\offline\\solid_principle\\design_principles_solid\\ocp\\after\\whquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|solutionrelative:ocp\\after\\whquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|c:\\users\\computrade\\source\\repos\\offline\\solid_principle\\design_principles_solid\\ocp\\after\\tfquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|solutionrelative:ocp\\after\\tfquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|c:\\users\\computrade\\source\\repos\\offline\\solid_principle\\design_principles_solid\\ocp\\after\\mcqquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|solutionrelative:ocp\\after\\mcqquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|c:\\users\\computrade\\source\\repos\\offline\\solid_principle\\design_principles_solid\\ocp\\after\\questionbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1631761-A2B4-4932-90F6-F56254FBE709}|OCP\\OCP.csproj|solutionrelative:ocp\\after\\questionbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +34,84 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TFQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\TFQuestion.cs",
+              "RelativeDocumentMoniker": "OCP\\After\\TFQuestion.cs",
+              "ToolTip": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\TFQuestion.cs",
+              "RelativeToolTip": "OCP\\After\\TFQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T16:23:18.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MCQQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\MCQQuestion.cs",
+              "RelativeDocumentMoniker": "OCP\\After\\MCQQuestion.cs",
+              "ToolTip": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\MCQQuestion.cs",
+              "RelativeToolTip": "OCP\\After\\MCQQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T16:23:10.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WHQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\WHQuestion.cs",
+              "RelativeDocumentMoniker": "OCP\\After\\WHQuestion.cs",
+              "ToolTip": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\WHQuestion.cs",
+              "RelativeToolTip": "OCP\\After\\WHQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T16:22:56.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\Question.cs",
+              "RelativeDocumentMoniker": "OCP\\After\\Question.cs",
+              "ToolTip": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\Question.cs",
+              "RelativeToolTip": "OCP\\After\\Question.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T16:22:37.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuestionBank.cs",
+              "DocumentMoniker": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\QuestionBank.cs",
+              "RelativeDocumentMoniker": "OCP\\After\\QuestionBank.cs",
+              "ToolTip": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\After\\QuestionBank.cs",
+              "RelativeToolTip": "OCP\\After\\QuestionBank.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T16:22:05.889Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\SRP\\Program.cs",
-              "RelativeDocumentMoniker": "SRP\\Program.cs",
-              "ToolTip": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\SRP\\Program.cs",
-              "RelativeToolTip": "SRP\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\Program.cs",
+              "RelativeDocumentMoniker": "OCP\\Program.cs",
+              "ToolTip": "C:\\Users\\Computrade\\source\\repos\\offline\\Solid_Principle\\Design_Principles_SOLID\\OCP\\Program.cs",
+              "RelativeToolTip": "OCP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-26T12:02:09.974Z",
+              "WhenOpened": "2026-07-26T16:14:00.653Z",
               "EditorCaption": ""
             }
           ]
